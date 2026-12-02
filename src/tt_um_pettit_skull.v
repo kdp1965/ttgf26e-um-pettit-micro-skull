@@ -15,8 +15,9 @@
  * 8-bit counters, sx and sy, that wrap by themselves.  A line is
  * 3 x 256 + 32 clocks and a frame 2 x 256 + 13 lines, so the counters wait in
  * the blanking for what is left over, and a little more or less than that
- * moves the picture: sx waits one clock more once a frame (a pixel to the
- * right), sy one line less (a line up).
+ * moves the picture: once a frame sx waits one clock more (a pixel to the
+ * right) or one less (to the left), and sy one line less (a line up) or one
+ * more (down).
  */
 
 `default_nettype none
@@ -28,8 +29,8 @@ module tt_um_pettit_skull (
     input  wire       rst_n     // reset_n - low to reset
 );
 
-  wire stop_x = ui_in[0];     // no movement to the right
-  wire stop_y = ui_in[1];     // no movement up
+  wire left   = ui_in[0];     // move to the left (low: to the right)
+  wire down   = ui_in[1];     // move down (low: up)
   wire invert = ui_in[2];     // black skulls on white
 
   // ---------------------------------------------------------------- timing
@@ -38,12 +39,18 @@ module tt_um_pettit_skull (
   reg [9:0] hc, vc;
   reg [7:0] sx, sy;           // where in the 256 x 256 picture
 
-  wire h_end = (hc == 10'd799);
+  wire h_31  = &hc[4:0];
+  wire h_end = (hc[9:5] == 5'b11000) & h_31;      // 799
   wire v_end = (vc == 10'd524);
+  wire vs_n  = ~(vc[9:1] == 9'd245);              // lines 490, 491
 
-  wire h_wait = (hc[9:5] == 5'b10100) |           // clocks 640..671 of every line
-                (h_end & v_end & ~stop_x);        // and the last clock of the frame
-  wire v_wait = vc[9] & ~(v_end & ~stop_y);       // lines 512..523 (and 524 if stopped)
+  // sx waits for clocks 640..671 of every line, and once a frame for one
+  // clock more (the last of the frame) or one less (not for 671 of the last line)
+  wire h_wait = ((hc[9:5] == 5'b10100) & ~(left & h_31 & v_end)) |
+                (h_end & v_end & ~left);
+  // sy waits for lines 512..523: one less than what is left over.  Going
+  // down it waits for the two lines of the vertical sync as well: one more.
+  wire v_wait = (vc[9] & ~v_end) | (down & ~vs_n);
 
   always @(posedge clk) begin
     if (!rst_n) begin
@@ -60,7 +67,6 @@ module tt_um_pettit_skull (
   end
 
   wire hs_n   = ~((hc[9:4] >= 6'd41) && (hc[9:4] < 6'd47));   // 656 .. 751
-  wire vs_n   = ~(vc[9:1] == 9'd245);                         // 490, 491
   wire active = ~(hc[9] & (hc[8] | hc[7])) &                  // hc < 640
                 ~(vc[9] | (&vc[8:5]));                        // vc < 480
 

@@ -24,8 +24,8 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "stop the movement to the right"
-  ui[1]: "stop the movement up"
+  ui[0]: "move left (low: right)"
+  ui[1]: "move down (low: up)"
   ui[2]: "invert: black skulls on white"
   ui[3]: ""
   ui[4]: ""

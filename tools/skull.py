@@ -69,7 +69,7 @@ class Model:
 
     def step(self, ui=0):
         hc, vc, sx, sy = self.hc, self.vc, self.sx, self.sy
-        stop_x, stop_y, invert = ui & 1, (ui >> 1) & 1, (ui >> 2) & 1
+        left, down, invert = ui & 1, (ui >> 1) & 1, (ui >> 2) & 1
         h_end = hc == 799
         v_end = vc == 524
         hs_n = not (41 <= (hc >> 4) < 47)
@@ -83,8 +83,8 @@ class Model:
         white = active and ((inside and HALF[v][u]) != bool(invert) if inside else bool(invert))
         w = 0x77 if white else 0
         self.out = (0x80 if hs_n else 0) | (0x08 if vs_n else 0) | w
-        h_wait = (hc >> 5) == 0b10100 or (h_end and v_end and not stop_x)
-        v_wait = bool(vc & 0x200) and not (v_end and not stop_y)
+        h_wait = ((hc >> 5) == 0b10100 and not (left and hc & 31 == 31 and v_end)) or (h_end and v_end and not left)
+        v_wait = (bool(vc & 0x200) and not v_end) or (down and not vs_n)
         self.hc = 0 if h_end else hc + 1
         if h_end:
             self.vc = 0 if v_end else vc + 1

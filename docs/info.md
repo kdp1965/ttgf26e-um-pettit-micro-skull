@@ -21,8 +21,9 @@ counters, `sx` and `sy`, say where in the picture the beam is, and they wrap by 
 picture repeats every 256 pixels and every 256 lines: a skull and 64 pixels of space. A line is
 3 x 256 + 32 clocks and a frame is 2 x 256 + 13 lines, so both counters wait in the blanking for
 what is left over. Waiting a little more or less than that moves the picture: once a frame `sx`
-waits one clock more (the skulls move a pixel to the right) and `sy` one line less (a line up).
-That is 60 pixels a second each way, with no position register, adder or comparator.
+waits one clock more (the skulls move a pixel to the right) or one less (to the left), and `sy`
+one line less (a line up) or one more (down). That is 60 pixels a second each way, with no
+position register, adder or comparator.
 
 ## How to test
 
@@ -32,13 +33,13 @@ low the skulls are white on black and drift to the right and upwards.
 
 | Input | |
 |---|---|
-| `ui[0]` | high: no movement to the right |
-| `ui[1]` | high: no movement up |
+| `ui[0]` | high: the skulls move to the left |
+| `ui[1]` | high: the skulls move down |
 | `ui[2]` | high: black skulls on white |
 
 The six colour outputs all carry the same signal.
 
-`test/` compares every clock of the outputs with a model (`tools/skull.py`) for three frames, at
+`test/` compares every clock of the outputs with a model (`tools/skull.py`) for more than three frames, at
 RTL and on the hardened netlist. `python3 tools/skull.py frame 60 out.png` draws a frame.
 
 ## External hardware
