@@ -8,6 +8,8 @@ and `uo_out`). The top module is `tt_um_pettit_micro_skull`.
 
 ![The display](docs/skulls.png)
 
+**[Open it in the VGA Playground](https://vga-playground.com/?repo=https://github.com/kdp1965/ttgf26e-um-pettit-micro-skull)**: the design running in the browser, with its Verilog beside it.
+
 The 48 x 48 skull is symmetric, so only its half is stored, as logic. It repeats every 256 pixels
 and 256 lines, and it moves because its two counters wait a little more or less than a whole
 period in the blanking. [The datasheet](docs/info.md) has the details.
