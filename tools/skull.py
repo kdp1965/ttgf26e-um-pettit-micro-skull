@@ -21,6 +21,8 @@ def bone(u, v):
     jaw = 34 <= y <= 46 and x <= 12.5 - max(0, y - 42) * 1.2          # the teeth and the chin
     if not (cran or cheek or jaw):
         return 0
+    if (u == 12 and y > 39) or (u == 11 and y > 41):                  # round the corners of the jaw
+        return 0
     if ((x - 10.0) / 6.6) ** 2 + ((y - 20.5) / 6.2) ** 2 <= 1.0:      # an eye socket
         return 0
     if 28 <= y <= 33 and x <= (y - 27) * 0.75:                        # the nose
