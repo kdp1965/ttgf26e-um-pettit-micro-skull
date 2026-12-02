@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#12203a" stroke-width="1"/></pattern>
+  <radialGradient id="glowL" cx="24%" cy="52%" r="60%"><stop offset="0" stop-color="#0b2a55" stop-opacity=".9"/><stop offset=".55" stop-color="#070d22" stop-opacity=".5"/><stop offset="1" stop-color="#04060f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx="88%" cy="8%" r="55%"><stop offset="0" stop-color="#4a1050" stop-opacity=".55"/><stop offset="1" stop-color="#04060f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#22e6ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1226"/><stop offset="1" stop-color="#060a17"/></linearGradient>
+  <filter id="tglow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="sglow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="screen"><rect x="0" y="0" width="640" height="480"/></clipPath>
+  <g id="sk" transform="scale(4)"><path d="M19 0h10v1h-10zM15 1h18v1h-18zM13 2h22v1h-22zM11 3h26v1h-26zM10 4h28v1h-28zM9 5h30v1h-30zM8 6h32v1h-32zM7 7h34v1h-34zM6 8h36v1h-36zM5 9h38v1h-38zM5 10h38v1h-38zM4 11h40v1h-40zM4 12h40v1h-40zM4 13h40v1h-40zM3 14h42v1h-42zM3 15h8v1h-8zM17 15h14v1h-14zM37 15h8v1h-8zM3 16h6v1h-6zM19 16h10v1h-10zM39 16h6v1h-6zM3 17h6v1h-6zM19 17h10v1h-10zM39 17h6v1h-6zM3 18h5v1h-5zM20 18h8v1h-8zM40 18h5v1h-5zM3 19h5v1h-5zM20 19h8v1h-8zM40 19h5v1h-5zM3 20h4v1h-4zM21 20h6v1h-6zM41 20h4v1h-4zM4 21h3v1h-3zM21 21h6v1h-6zM41 21h3v1h-3zM4 22h4v1h-4zM20 22h8v1h-8zM40 22h4v1h-4zM4 23h4v1h-4zM20 23h8v1h-8zM40 23h4v1h-4zM5 24h4v1h-4zM19 24h10v1h-10zM39 24h4v1h-4zM5 25h4v1h-4zM19 25h10v1h-10zM39 25h4v1h-4zM6 26h5v1h-5zM17 26h14v1h-14zM37 26h5v1h-5zM6 27h36v1h-36zM6 28h17v1h-17zM25 28h17v1h-17zM6 29h16v1h-16zM26 29h16v1h-16zM6 30h16v1h-16zM26 30h16v1h-16zM7 31h14v1h-14zM27 31h14v1h-14zM8 32h12v1h-12zM28 32h12v1h-12zM9 33h10v1h-10zM29 33h10v1h-10zM9 34h30v1h-30zM10 35h28v1h-28zM11 36h26v1h-26zM11 37h5v1h-5zM17 37h4v1h-4zM22 37h4v1h-4zM27 37h4v1h-4zM32 37h5v1h-5zM11 38h5v1h-5zM17 38h4v1h-4zM22 38h4v1h-4zM27 38h4v1h-4zM32 38h5v1h-5zM11 39h5v1h-5zM17 39h4v1h-4zM22 39h4v1h-4zM27 39h4v1h-4zM32 39h5v1h-5zM12 40h1v1h-1zM35 40h1v1h-1zM12 41h4v1h-4zM17 41h4v1h-4zM22 41h4v1h-4zM27 41h4v1h-4zM32 41h4v1h-4zM13 42h3v1h-3zM17 42h4v1h-4zM22 42h4v1h-4zM27 42h4v1h-4zM32 42h3v1h-3zM13 43h3v1h-3zM17 43h4v1h-4zM22 43h4v1h-4zM27 43h4v1h-4zM32 43h3v1h-3zM14 44h20v1h-20zM15 45h18v1h-18zM16 46h16v1h-16z" fill="#f4f8ff"/></g>
+  <style>.t{font-family:Menlo,'SF Mono',Monaco,monospace} .b{font-weight:bold}</style>
+</defs>
+<rect width="1280" height="640" fill="#04060f"/>
+<rect width="1280" height="640" fill="url(#grid)" opacity=".55"/>
+<rect width="1280" height="640" fill="url(#glowL)"/>
+<rect width="1280" height="640" fill="url(#glowR)"/>
+
+<g fill="#1b3358"><rect x="120" y="30" width="14" height="16" rx="2"/><rect x="120" y="594" width="14" height="16" rx="2"/><rect x="182" y="30" width="14" height="16" rx="2"/><rect x="182" y="594" width="14" height="16" rx="2"/><rect x="244" y="30" width="14" height="16" rx="2"/><rect x="244" y="594" width="14" height="16" rx="2"/><rect x="306" y="30" width="14" height="16" rx="2"/><rect x="306" y="594" width="14" height="16" rx="2"/><rect x="368" y="30" width="14" height="16" rx="2"/><rect x="368" y="594" width="14" height="16" rx="2"/><rect x="430" y="30" width="14" height="16" rx="2"/><rect x="430" y="594" width="14" height="16" rx="2"/><rect x="492" y="30" width="14" height="16" rx="2"/><rect x="492" y="594" width="14" height="16" rx="2"/></g>
+<rect x="56" y="44" width="508" height="552" rx="22" fill="url(#panel)" stroke="#1f3a66" stroke-width="2"/>
+<rect x="68" y="56" width="484" height="528" rx="14" fill="none" stroke="#12233f"/>
+
+<rect x="80" y="78" width="460" height="345" fill="#000" stroke="#2b5490" stroke-width="2"/>
+<g transform="translate(80 78) scale(0.71875)" clip-path="url(#screen)" filter="url(#sglow)"><use href="#sk" x="-90" y="-150"/><use href="#sk" x="166" y="-150"/><use href="#sk" x="422" y="-150"/><use href="#sk" x="-90" y="106"/><use href="#sk" x="166" y="106"/><use href="#sk" x="422" y="106"/><use href="#sk" x="-90" y="362"/><use href="#sk" x="166" y="362"/><use href="#sk" x="422" y="362"/></g>
+<text x="80" y="446" class="t b" font-size="12" fill="#22e6ff" letter-spacing="3">VGA 640 x 480 · 60 Hz</text><text x="540" y="446" class="t" font-size="11" fill="#5b6b8c" letter-spacing="2" text-anchor="end">25.175 MHz</text>
+<line x1="80" y1="458" x2="540" y2="458" stroke="#1f3a66"/>
+
+<g transform="translate(92 474) scale(2)"><path d="M19 0h5v1h-5zM15 1h9v1h-9zM13 2h11v1h-11zM11 3h13v1h-13zM10 4h14v1h-14zM9 5h15v1h-15zM8 6h16v1h-16zM7 7h17v1h-17zM6 8h18v1h-18zM5 9h19v1h-19zM5 10h19v1h-19zM4 11h20v1h-20zM4 12h20v1h-20zM4 13h20v1h-20zM3 14h21v1h-21zM3 15h8v1h-8zM17 15h7v1h-7zM3 16h6v1h-6zM19 16h5v1h-5zM3 17h6v1h-6zM19 17h5v1h-5zM3 18h5v1h-5zM20 18h4v1h-4zM3 19h5v1h-5zM20 19h4v1h-4zM3 20h4v1h-4zM21 20h3v1h-3zM4 21h3v1h-3zM21 21h3v1h-3zM4 22h4v1h-4zM20 22h4v1h-4zM4 23h4v1h-4zM20 23h4v1h-4zM5 24h4v1h-4zM19 24h5v1h-5zM5 25h4v1h-4zM19 25h5v1h-5zM6 26h5v1h-5zM17 26h7v1h-7zM6 27h18v1h-18zM6 28h17v1h-17zM6 29h16v1h-16zM6 30h16v1h-16zM7 31h14v1h-14zM8 32h12v1h-12zM9 33h10v1h-10zM9 34h15v1h-15zM10 35h14v1h-14zM11 36h13v1h-13zM11 37h5v1h-5zM17 37h4v1h-4zM22 37h2v1h-2zM11 38h5v1h-5zM17 38h4v1h-4zM22 38h2v1h-2zM11 39h5v1h-5zM17 39h4v1h-4zM22 39h2v1h-2zM12 40h1v1h-1zM12 41h4v1h-4zM17 41h4v1h-4zM22 41h2v1h-2zM13 42h3v1h-3zM17 42h4v1h-4zM22 42h2v1h-2zM13 43h3v1h-3zM17 43h4v1h-4zM22 43h2v1h-2zM14 44h10v1h-10zM15 45h9v1h-9zM16 46h8v1h-8z" fill="#ff4fd8"/><path d="M24 0h5v1h-5zM24 1h9v1h-9zM24 2h11v1h-11zM24 3h13v1h-13zM24 4h14v1h-14zM24 5h15v1h-15zM24 6h16v1h-16zM24 7h17v1h-17zM24 8h18v1h-18zM24 9h19v1h-19zM24 10h19v1h-19zM24 11h20v1h-20zM24 12h20v1h-20zM24 13h20v1h-20zM24 14h21v1h-21zM24 15h7v1h-7zM37 15h8v1h-8zM24 16h5v1h-5zM39 16h6v1h-6zM24 17h5v1h-5zM39 17h6v1h-6zM24 18h4v1h-4zM40 18h5v1h-5zM24 19h4v1h-4zM40 19h5v1h-5zM24 20h3v1h-3zM41 20h4v1h-4zM24 21h3v1h-3zM41 21h3v1h-3zM24 22h4v1h-4zM40 22h4v1h-4zM24 23h4v1h-4zM40 23h4v1h-4zM24 24h5v1h-5zM39 24h4v1h-4zM24 25h5v1h-5zM39 25h4v1h-4zM24 26h7v1h-7zM37 26h5v1h-5zM24 27h18v1h-18zM25 28h17v1h-17zM26 29h16v1h-16zM26 30h16v1h-16zM27 31h14v1h-14zM28 32h12v1h-12zM29 33h10v1h-10zM24 34h15v1h-15zM24 35h14v1h-14zM24 36h13v1h-13zM24 37h2v1h-2zM27 37h4v1h-4zM32 37h5v1h-5zM24 38h2v1h-2zM27 38h4v1h-4zM32 38h5v1h-5zM24 39h2v1h-2zM27 39h4v1h-4zM32 39h5v1h-5zM35 40h1v1h-1zM24 41h2v1h-2zM27 41h4v1h-4zM32 41h4v1h-4zM24 42h2v1h-2zM27 42h4v1h-4zM32 42h3v1h-3zM24 43h2v1h-2zM27 43h4v1h-4zM32 43h3v1h-3zM24 44h10v1h-10zM24 45h9v1h-9zM24 46h8v1h-8z" fill="#ff4fd8" fill-opacity=".16"/><path d="M24 -2V50" stroke="#22e6ff" stroke-width=".6" stroke-dasharray="2 1.5"/></g>
+<text class="t b" font-size="13" letter-spacing="2"><tspan x="212" y="498" fill="#ffe1f8">ONLY HALF IS STORED</tspan></text>
+<text class="t" font-size="12" letter-spacing="1.5" fill="#7c88a3"><tspan x="212" y="522">24 x 48 pixels as logic,</tspan><tspan x="212" y="542">mirrored about the centre line</tspan><tspan x="212" y="562">and shown at 4x</tspan></text>
+
+<text x="624" y="138" class="t b" font-size="17" fill="#22e6ff" letter-spacing="5.5">TINY TAPEOUT · ttgf26e · MICRO TILE</text>
+<path d="M564 196 H600 L624 172 H1232" fill="none" stroke="#1f3a66" stroke-width="2"/><circle cx="1238" cy="172" r="5" fill="none" stroke="#2b5490" stroke-width="2"/>
+<text x="618" y="282" class="t b" font-size="92" fill="url(#title)" filter="url(#tglow)" opacity=".55"><tspan>Micro</tspan><tspan>Skulls</tspan></text>
+<text x="618" y="282" class="t b" font-size="92"><tspan fill="#f4f8ff">Micro</tspan><tspan fill="url(#title)">Skulls</tspan></text>
+<rect x="624" y="312" width="72" height="5" rx="2.5" fill="#22e6ff"/><rect x="704" y="312" width="24" height="5" rx="2.5" fill="#ff4fd8"/>
+<text class="t" font-size="24" fill="#c3cde0"><tspan x="624" y="366">Skulls drifting across a VGA display,</tspan><tspan x="624" y="400">from a quarter of a tile.</tspan></text>
+<text class="t b" font-size="15" letter-spacing="2"><tspan x="624" y="448" fill="#5b6b8c">PICTURE</tspan><tspan x="713" y="448" fill="#22e6ff">48 x 48</tspan><tspan x="812" y="448" fill="#5b6b8c">ROM</tspan><tspan x="860" y="448" fill="#ff4fd8">1152 BITS, ~100 GATES</tspan></text>
+<text class="t b" font-size="15" letter-spacing="2"><tspan x="624" y="480" fill="#5b6b8c">MOVES</tspan><tspan x="695" y="480" fill="#22e6ff">LEFT / RIGHT · UP / DOWN</tspan></text>
+<text class="t" font-size="10.5" letter-spacing="1.5" fill="#5b6b8c"><tspan x="624" y="502">NO POSITION REGISTER · NO ADDER · THE COUNTERS WAIT IN THE BLANKING</tspan></text>
+
+<path d="M564 560 H636 L660 538 H1232" fill="none" stroke="#1f3a66" stroke-width="2"/><circle cx="1238" cy="538" r="5" fill="none" stroke="#2b5490" stroke-width="2"/>
+<g class="t b" font-size="15" letter-spacing="1.5" text-anchor="middle">
+  <rect x="624" y="562" width="176" height="36" rx="18" fill="#081a2c" stroke="#22e6ff" stroke-opacity=".6"/><text x="712" y="585" fill="#d9fbff">39 FLIP-FLOPS</text>
+  <rect x="814" y="562" width="156" height="36" rx="18" fill="#081a2c" stroke="#22e6ff" stroke-opacity=".6"/><text x="892" y="585" fill="#d9fbff">~240 GATES</text>
+  <rect x="984" y="562" width="100" height="36" rx="18" fill="#1c0a22" stroke="#ff4fd8" stroke-opacity=".6"/><text x="1034" y="585" fill="#ffe1f8">GF180</text>
+</g>
+<text x="1238" y="622" class="t" font-size="15" fill="#7c88a3" text-anchor="end" letter-spacing="2">Ken Pettit</text>
+</svg>
