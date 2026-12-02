@@ -2,7 +2,7 @@
  * Copyright (c) 2026 Ken Pettit
  * SPDX-License-Identifier: Apache-2.0
  *
- * tt_um_pettit_skull - skulls drifting across a VGA display, for the Tiny
+ * tt_um_pettit_micro_skull - skulls drifting across a VGA display, for the Tiny
  * Tapeout micro tile (151.20 x 66.64 um of gf180mcu; clk, rst_n, ui_in and
  * uo_out only).
  *
@@ -22,7 +22,7 @@
 
 `default_nettype none
 
-module tt_um_pettit_skull (
+module tt_um_pettit_micro_skull (
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire       clk,      // clock

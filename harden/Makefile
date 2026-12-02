@@ -1,4 +1,4 @@
-# Harden tt_um_pettit_skull on this machine with LibreLane.
+# Harden tt_um_pettit_micro_skull on this machine with LibreLane.
 #
 #   make harden TAG=t1 [OVERLAY=trial.json] [TO=OpenROAD.GlobalRouting]
 #   make synth  TAG=s1          synthesis only: runs/s1/*-yosys-synthesis/reports/stat.rpt
@@ -38,7 +38,7 @@ clean:
 
 # Copy a run's GDS, LEF and powered netlist to ../local_build/, which is what
 # the gds workflow publishes and prechecks:  make promote RUN=runs/s1
-TOP = tt_um_pettit_skull
+TOP = tt_um_pettit_micro_skull
 promote:
 	@test -f $(RUN)/final/gds/$(TOP).gds || (echo "no final GDS in '$(RUN)'"; exit 1)
 	mkdir -p ../local_build/gds ../local_build/lef ../local_build/pnl

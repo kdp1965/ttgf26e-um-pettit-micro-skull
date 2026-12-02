@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_pettit_skull
+MACRO tt_um_pettit_micro_skull
   CLASS BLOCK ;
-  FOREIGN tt_um_pettit_skull ;
+  FOREIGN tt_um_pettit_micro_skull ;
   ORIGIN 0.000 0.000 ;
   SIZE 151.200 BY 66.640 ;
   PIN VGND
@@ -290,6 +290,6 @@ MACRO tt_um_pettit_skull
         RECT 4.570 4.310 149.900 5.210 ;
         RECT 4.570 0.700 150.200 4.310 ;
   END
-END tt_um_pettit_skull
+END tt_um_pettit_micro_skull
 END LIBRARY
 

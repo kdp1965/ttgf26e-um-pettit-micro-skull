@@ -1,4 +1,4 @@
-module tt_um_pettit_skull (clk,
+module tt_um_pettit_micro_skull (clk,
     rst_n,
     VPWR,
     VGND,
