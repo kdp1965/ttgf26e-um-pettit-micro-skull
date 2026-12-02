@@ -35,11 +35,15 @@ low the skulls are white on black and drift to the right and upwards.
 |---|---|
 | `ui[0]` | high: the skulls move to the left |
 | `ui[1]` | high: the skulls move down |
-| `ui[2]` | high: black skulls on white |
+| `ui[2]` | high: no movement left or right |
+| `ui[3]` | high: no movement up or down |
+| `ui[4]` | high: black skulls on white |
 
 The six colour outputs all carry the same signal.
 
-`test/` compares every clock of the outputs with a model (`tools/skull.py`) for more than three frames, at
+The four direction inputs give the eight compass directions and a picture that stands still.
+
+`test/` compares every clock of the outputs with a model (`tools/skull.py`) for six frames, at
 RTL and on the hardened netlist. `python3 tools/skull.py frame 60 out.png` draws a frame.
 
 ## External hardware

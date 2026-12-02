@@ -26,9 +26,9 @@ pinout:
   # Inputs
   ui[0]: "move left (low: right)"
   ui[1]: "move down (low: up)"
-  ui[2]: "invert: black skulls on white"
-  ui[3]: ""
-  ui[4]: ""
+  ui[2]: "no movement left or right"
+  ui[3]: "no movement up or down"
+  ui[4]: "invert: black skulls on white"
   ui[5]: ""
   ui[6]: ""
   ui[7]: ""

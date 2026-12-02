@@ -31,7 +31,9 @@ module tt_um_pettit_micro_skull (
 
   wire left   = ui_in[0];     // move to the left (low: to the right)
   wire down   = ui_in[1];     // move down (low: up)
-  wire invert = ui_in[2];     // black skulls on white
+  wire stop_x = ui_in[2];     // no movement left or right
+  wire stop_y = ui_in[3];     // no movement up or down
+  wire invert = ui_in[4];     // black skulls on white
 
   // ---------------------------------------------------------------- timing
   // H: 640 visible, 16 front porch, 96 sync, 48 back porch = 800
@@ -46,11 +48,12 @@ module tt_um_pettit_micro_skull (
 
   // sx waits for clocks 640..671 of every line, and once a frame for one
   // clock more (the last of the frame) or one less (not for 671 of the last line)
-  wire h_wait = ((hc[9:5] == 5'b10100) & ~(left & h_31 & v_end)) |
-                (h_end & v_end & ~left);
+  wire h_wait = ((hc[9:5] == 5'b10100) & ~(left & ~stop_x & h_31 & v_end)) |
+                (h_end & v_end & ~left & ~stop_x);
   // sy waits for lines 512..523: one less than what is left over.  Going
   // down it waits for the two lines of the vertical sync as well: one more.
-  wire v_wait = (vc[9] & ~v_end) | (down & ~vs_n);
+  // Stopped, it waits for line 524 too: exactly what is left over.
+  wire v_wait = (vc[9] & ~(v_end & ~stop_y)) | (down & ~stop_y & ~vs_n);
 
   always @(posedge clk) begin
     if (!rst_n) begin
@@ -95,6 +98,6 @@ module tt_um_pettit_micro_skull (
   end
   assign uo_out = {hs_r, w_r, w_r, w_r, vs_r, w_r, w_r, w_r};
 
-  wire _unused = &{ui_in[7:3], 1'b0};
+  wire _unused = &{ui_in[7:5], 1'b0};
 
 endmodule

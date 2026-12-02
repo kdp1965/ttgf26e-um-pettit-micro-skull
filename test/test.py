@@ -2,7 +2,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """Every clock of uo_out against tools/skull.py's model: two frames and a
 little more (the picture moves at the end of a frame), then a frame and more
-going the other way with the picture inverted, then the VGA timing."""
+going the other way with the picture inverted, a frame stopped, a frame
+moving down only and one moving left only, then the VGA timing."""
 import os
 import sys
 
@@ -32,7 +33,7 @@ async def test_skull(dut):
     vs = []
     last = 0x88
     white = 0
-    for ui, clocks in ((0, 2 * FRAME + 5000), (7, FRAME + 3000), (2, 12000), (1, 5000)):
+    for ui, clocks in ((0, 2 * FRAME + 5000), (0x13, FRAME + 3000), (0x0C, FRAME), (0x06, FRAME), (0x09, FRAME + 5000)):
         dut.ui_in.value = ui
         for _ in range(clocks):
             await FallingEdge(dut.clk)
